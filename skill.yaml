@@ -1,5 +1,5 @@
 name: "douyin_content_forge"
-title: "抖音多图内容工坊"
-description: "把素材加工成抖音多图文作品，管选题打分、强钩子标题、多图结构和发布复盘，用户做抖音选题、写标题封面、组织图文或复盘数据时使用。"
+title: "抖音多图外网素材雷达与内容工坊"
+description: "专为抖音收藏型多图文创作者打造的外网动态 Feed 雷达与素材引擎。结合对标高赞模型与双尺子过滤机制，从外网全平台发现、核实并推送可直接交给 ChatGPT 写初稿的结构化素材包与配图线索，同时支持对标爆款外网溯源、钩子标题打磨与发布数据复盘。"
 category: "Work and knowledge"
 include_in_prompt: true
